@@ -1,0 +1,77 @@
+# ============================================================
+# 每日简报 · 配置文件
+# 想加/删来源，只需要改这个文件。抓取失败的来源会被自动跳过，不影响其他来源。
+# category 可选: world(国际/时政) tech(科技/AI) business(财经/市场)
+#               science(科学/健康) chinese(中文圈) culture(文化/娱乐/体育)
+# ============================================================
+
+site:
+  title: "每日简报"
+  timezone: "America/New_York"     # 简报日期按这个时区计算
+
+llm:
+  model: "claude-sonnet-5-5"       # 想更便宜可改为 claude-haiku-5-5
+  max_items: 350                   # 每天最多送给 AI 的条目数
+
+lookback_hours: 26                 # 抓取最近多少小时的内容
+
+brief:
+  top_n: 5                         # “今日最重要”条数
+  per_category: 5                  # 每个分类最多几条
+  videos: 3                        # YouTube 精选数量
+  transcripts: 8                   # 最多读取几个视频的字幕给 AI 参考
+
+sources:
+  rss:
+    # ---- 综合新闻（英文）----
+    - { name: "Google News",      url: "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", category: world, limit: 40 }
+    - { name: "Google News World", url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en", category: world, limit: 30 }
+    - { name: "BBC World",        url: "https://feeds.bbci.co.uk/news/world/rss.xml", category: world }
+    - { name: "NPR",              url: "https://feeds.npr.org/1001/rss.xml", category: world }
+    - { name: "The Guardian",     url: "https://www.theguardian.com/world/rss", category: world }
+    - { name: "Al Jazeera",       url: "https://www.aljazeera.com/xml/rss/all.xml", category: world }
+    - { name: "New York Times",   url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", category: world }
+
+    # ---- 科技 / AI ----
+    - { name: "Google News Tech", url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en", category: tech, limit: 30 }
+    - { name: "Hacker News",      url: "https://hnrss.org/frontpage?points=150", category: tech, platform: hackernews }
+    - { name: "Ars Technica",     url: "https://feeds.arstechnica.com/arstechnica/index", category: tech }
+    - { name: "The Verge",        url: "https://www.theverge.com/rss/index.xml", category: tech }
+    - { name: "TechCrunch",       url: "https://techcrunch.com/feed/", category: tech }
+
+    # ---- 财经 / 市场 ----
+    - { name: "Google News Business", url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en", category: business, limit: 30 }
+    - { name: "CNBC",             url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", category: business }
+    - { name: "BBC Business",     url: "https://feeds.bbci.co.uk/news/business/rss.xml", category: business }
+
+    # ---- 科学 / 健康 ----
+    - { name: "Google News Science", url: "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en", category: science, limit: 20 }
+    - { name: "Google News Health",  url: "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en", category: science, limit: 20 }
+
+    # ---- 文化 / 娱乐 / 体育 ----
+    - { name: "Google News Entertainment", url: "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en", category: culture, limit: 20 }
+    - { name: "Google News Sports",        url: "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en", category: culture, limit: 20 }
+
+    # ---- 中文 ----
+    - { name: "Google 新闻（简体）", url: "https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans", category: chinese, limit: 30 }
+    - { name: "Google 新聞（繁體）", url: "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant", category: chinese, limit: 20 }
+    - { name: "BBC 中文",         url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", category: chinese }
+    - { name: "DW 中文",          url: "https://rss.dw.com/rdf/rss-chi-all", category: chinese }
+    - { name: "纽约时报中文网",     url: "https://cn.nytimes.com/rss/", category: chinese }
+
+    # ---- 社区 / 热搜 ----
+    - { name: "Reddit r/worldnews",  url: "https://www.reddit.com/r/worldnews/top/.rss?t=day", category: world, platform: reddit, limit: 15 }
+    - { name: "Reddit r/technology", url: "https://www.reddit.com/r/technology/top/.rss?t=day", category: tech, platform: reddit, limit: 15 }
+    - { name: "Reddit r/science",    url: "https://www.reddit.com/r/science/top/.rss?t=day", category: science, platform: reddit, limit: 10 }
+    - { name: "Google Trends US",    url: "https://trends.google.com/trending/rss?geo=US", category: culture, platform: trends, limit: 20 }
+
+  # YouTube：填频道的 @handle（打开频道主页，网址里 @ 开头那段）
+  youtube:
+    - { handle: "@BBCNews",          category: world }
+    - { handle: "@AlJazeeraEnglish", category: world }
+    - { handle: "@DWNews",           category: world }
+    - { handle: "@CNBCtelevision",   category: business }
+    - { handle: "@Fireship",         category: tech }
+    - { handle: "@mkbhd",            category: tech }
+    - { handle: "@veritasium",       category: science }
+    - { handle: "@BBCNewsChinese",   category: chinese }
