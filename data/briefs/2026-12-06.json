@@ -1,0 +1,946 @@
+{
+ "mode": "raw",
+ "top": [],
+ "updates": [],
+ "categories": {
+  "world": [
+   {
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+    "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+    "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
+    "summary": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "One year on from Bondi Beach shooting, Australia remembers",
+    "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Australia remembers Bondi shooting victims, almost one year on",
+    "summary": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+    "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "California could be the first state to require standards for powerful AI models",
+    "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Cookie Time",
+    "summary": "It’s the time of year when holiday baking takes over your kitchen.",
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/06/briefing/cookie-time.html",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "tech": [
+   {
+    "title": "There are too many yearly app recaps",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Verge",
+      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Ars Technica",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 ",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Hacker News",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "platform": "hackernews"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "The next game with Grand Theft Auto VI-level graphics won't be released on new consoles for another 10 years.",
+    "summary": "GameGPU GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations IGN Grand Theft Auto VI: How gaming technology is helping everyone from scientists to filmmakers",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc1BDWnVGcS1lWjVRTElaSnZvNmFlZ21fNUVSYmVhUWFiVUdTYllXd0JwX01zTWg4aTE4SExhdHBLTTVRTTV4QjdLUnF4NEtSRmd6ekt2dTJQVm92VS1ETlctdzZDcUQwXzlJdzN3LWxJcnpSUDBaWThvcmRzU0xQU1VFaEIwOE9xc3lCMlFsdWI4QzFHM3podmQzMFBKX2stWE9nZW1DZnZyS3N0X2wyV3FUU1dJYXJOMFdBSkVuU0JUaHZNZWxKRUttcDlib3FMV2wwX2J3?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 265 # Comments: 62",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Hacker News",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "platform": "hackernews"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Kirby and the World Beyond: 3 possible reasons why it’s a game-key card",
+    "summary": "Nintendo Everything See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Nintendo Some key info about Nintendo’s controversial game-key cards Game File | Stephen Totilo Report shares supposed ",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Nintendo Everything",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUJoT2dlVVdudVAxQS0ydTlqNEUwMmFicmZSVkxpV2c0Y0l6SGhoM2FzNmhuYmZLUEpwamM3LTUzLVdwU1F4aUlKVnUxWGZ2c0ozcGs3U0VaY1hoMkVDMzRuMWpxX1BiOUQwSC1KNHdWZjI4Z3ZaV0dEVmZ4ZU5lYnkwT0s2bmhoXzRLVGJ1b2t1cFE?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 292 # Comments: 90",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Hacker News",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "platform": "hackernews"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 226 # Comments: ",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Hacker News",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "platform": "hackernews"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Open Music Theory",
+    "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 199 # Comments: 47",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Hacker News",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "platform": "hackernews"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+    "summary": "Nintendo Life Dragon Quest Monsters: The Withered World Review RPG Site Game Informer gives Dragon Quest Monsters: The Withered World 8/10—and wants the raids off the bench Digg Famitsu review scores – December 5, 2026 –",
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Nintendo Life",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlM1di1vZkIya0pRVmdadFdneEE2OTFPMFBNcEU2M1d3NXlTd1NJZm1aeGd6eXpBSFRpTmxDV2lRZkh6dXN3cVBnSmJUOTJkNXRfLW5PWGo1a1AzelYxMG5QaVB6X1lEVkQ0ZkZWeThsNF8zb0lPZU80ams3R2E4eEJFdk5nbDdoV2gwcm82MklvNUF2R0RRYk1iRUFCVF9BVkwwU3VJQ2k4SFVYVURZWmkxV2M?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "business": [
+   {
+    "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+    "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CNBC",
+      "link": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it.",
+    "summary": "Politico Why Most THC Drinks Could Disappear From Store Shelves After December 11 Food & Wine Raleigh hemp shop owners brace for upheaval less than a week before THC law change WRAL Hemp products will be banned Dec. 11. ",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Politico",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Business secretary warns against laws to slow AI development",
+    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "They'll do anything to keep their 3% mortgage",
+    "summary": "USA Today Fidelity flags an overlooked advantage for millions of homeowners TheStreet Low Mortgage Rates Keep Homeowners From Moving cwibc.co.id Living the Dream With a 3% Mortgage | The Wall Street Journal - newspaper M",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Major children’s clothing retailer to close all 495 stores after bankruptcy",
+    "summary": "The Independent Salmon Run Mall business closing WWNY The Children's Place closing all stores after bankruptcy filing USA Today Clothing chain with more than 500 stores in the US closing all locations after bankruptcy NB",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVgwcW4yV0hzb3NRNHlhWE5rWmk2STVTVXNzUlpJS2ZnZUwzckZDTDNxNzYyNUFOZ0NRYmZVbi14VlUzcUhlZ18zS1o4bjBWR09hMjk0eWlqX196YUhicm9WeU5xVUlkX2duem5VUVNMbHBQbndjT3hMUFlrYjFVVGJGYkVVN2dvV0E5ZmRWQ0ZibHJZb05ER3ZhSTlmdUQ4cFE?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Former DHS secretary Kristi L. Noem’s divorce is finalized",
+    "summary": "The Washington Post US lawmakers making fools of themselves is not just a laughing matter: Global Times editorial Global Times Reaction: Huang testifies in public Senate hearing Yahoo Jensen Huang GRILLED by Senators dur",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlNHQnNqbUF1NGRJX1pJOUFHSURsY3RjMEJYeVhPWGFrdklwVWhwMGt4M21XWXRtTDhHZ1drcDljUVU1ZXZuOE9wLV9DejhjQUFvR0ZKWFZXMXkzRy1NeFk2Ni1pQ2ozZDhEdlpBN3h4cnMybVViN2pld0JZdEJoNnlQQTNOS0FDOXFkYUgzcTN1eGlTV1IwM0JHNW5KcVhlV081eGlrajRza3EtZ01LRmlNbkg?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Mayor Johnson points to ferries as bridge closures begin",
+    "summary": "WJCL Long-term, single-lane closures on the US 17/SR 404 spur bridge major maintenance project begin December 7 Grice Connect Savannah mayor addresses River Street tourism dip, Talmadge Bridge construction WTOC Talmadge ",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "WJCL",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNejJmZy1rX3pkWFRvQlZleG1wbkszd21nZ0gzcWp1SEZjWGltVXM3VExMX2ZiU3N4MmJIc1dYZmlQV0N3YktPOUoxT3NiYTVEQU5WRkprUTBFWWR4dGFvQ3lHN2l3X3FWSzR5WGhoWlRqc1RvWE0zcE1JenhPa2NhSzhaNHJRNDJnVlR5UkdYSVRKYThneUFXNWpCYmVUc0N0V01zaDdzR1FFc01IUmltWUliWERxZnI0Q0M4eUhGVEFjQWxmQ19tQ2h1RzVaZE0?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "science": [
+   {
+    "title": "Anti-aging trend has wealthy elites ‘washing’ their blood, but doctors warn of limits",
+    "summary": "Fox News",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Fox News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFoRlFkYmFHcmNRMTRuNE5qUlVDd0dMSjl4QW9OdG16cV9oWUhiQVBheG1FTmphaTVRN2l3MGJWSGVNa3V0RVFGZHl1SFlMWFF1aXF6SW1CSy13Y29BMks4TUFVa3ZsSFFvWU53RVJqTHBTSmtfRldtZVJoLThBVWViT0V5OXNwU0k3Mlp3bVZvVlVPaUg0UWYyMXTSAaIBQVVfeXFMTmowNlVUWTJRS0VQQVJyelAyRHlPTFk0elVjZTBTTUNwM0JpUFJwcTR3RWdiVEd2UFJiOHZHTEctbGxLQUFKQ1BWM3V4aGQxUmlBdmNvdzRVWDJKOVBQZEJjdG8wRW9CWHJfd1FNQWlrRzdJV0pQcjJvUllVckdLM2FIeWJ6NDFnaGYzY01lMDJHc3ZyLU1tQjJtcnU1UHRFeVR3?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Planning for a Retirement They Didn’t Think They’d Live to See",
+    "summary": "The New York Times",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY203d0xUYzBQRXVaOFQyLUF4cWpPaUVXUDVjdVRfUHlEcU01emJnZXNXV3ludWRidFhIblBzQWFaX1pWOWZvZU5NVEJBOXpwa3lNdmJ5ckcyOUkxMldBd1FpSzNEY3doN0FIMVBMNkR5aFh0eXdkeFMzS3J2SHEzelNRNTlpNEx4XzE4?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "We May Have Detected The Gravitational Lensing of Gravitational Waves... But a Debate Is Brewing",
+    "summary": "ScienceAlert Physicists Debate Whether Black Hole Merger GW231123 Was Lensed MLQ.ai The heaviest black hole crash on record may have reached Earth in three copies Martin Cid Magazine",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "ScienceAlert",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVY1NkFyVlZXSkYxU19WQ0dQZmVYZUx3bW02NEE4SUZQTjFkbjk5bzVxandRakd4R0p0azRVMEdPQ1Njcy11bHUwa1hKU1pocXFqRm9rOWo0dWtNMVQtT1BING1kOEtnU1VraHUwVWR1WVlLelh6ODdTZTNnaklOck1tRFlpRF9ZcDhyNS1IMU9KQXByUzZCdE5pejJxUUxVSUhzNmtOVDhKbnpXNzVSYmRVOFhNSkJNWkNZamFVWQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Confirmed measles case reported at Mercy Springfield, health officials say",
+    "summary": "KY3 Measles exposure reported at Mercy Springfield ER OzarksFirst.com Person with measles visited Mercy Springfield ER on Thursday KSMU",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "KY3",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2dxdzNxelpZSlp2VUptSlpUc3gwbUY1Q2pQQVkyV2FQdHcxMUZWRkcwWU05SXdOb0trd2x5bmRuTXdKOEtmbDhZaTFqWWZselRKVV9mczYxYXJuZzdMOEF3dnp5UXVfWExUVE5SZDZ3cHRFZWNYSGFqT04tcFlFOUJOaWdTQkcySEJGa0pHNzFtT0pQbUxhRVBRY1NTdDk3TXNweNIBuAFBVV95cUxOOHRRTVQ2Smxqc2Y4WXpPN2JOUmFGalJZNzU2emNrVWM0NzlLNFpSQV94TnVUVmZMMGFweEczUy1wdjFRZEdIOVRBdk81cnZjZjZuTVFpbDhzVkNHX09DWmxJcHJTdi1yRVVfaW9tLW9zZmZjb3lLb25LRnBqTm9lSjhzeGZHdzlRVGVkU1p3RzM0ckh1ZXd1TklER2doSFR6Q1hXbzhjc20xMXVNREFXczhiOVlXeXpq?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+    "summary": "The New York Times Missouri man dies of alpha-gal syndrome after eating cheesesteak FOX4KC.com Missourian is second confirmed death from alpha-gal syndrome KBIA Cheesesteak Implicated in Missouri Man’s Death From Tickbor",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUI5ZDYxeEJad2ZabGFrd1RPdnQtMW96MzBXdHNKUFhFQ0t3U2RvenJ6OUVpMTB3eU1wTEZOWHZLTDZ2Vl9pOFNoTEU3YW04bzdjTXpfVDVmcDhJejhNeXI0cGN2eDVWQmNDcTV1UGNReEZLZG9XVWVQUDkxQUdnS3JDOEdVSlU?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+    "summary": "Science Daily A 443-year-old brass combination lock from a Spanish shipwreck off Wales has finally been opened, with CT scans revealing the four-letter code hidden since 1583 The Times of India A 400-Year-Old Shipwreck P",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Science Daily",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWUdRV3hNOVZGbDRaU1JXbkNEMjVMT1otN2J2ajNHdXJDbi1Lc2F3UmxTZHVQZEdWbGxReUhNZHpUNGNLSEk4STZQbDJJaUJzWXhQd1FkTjlWSTVJRGhZQi05WVJBLXZ3TXkwQlJUUQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+    "summary": "Live Science A 180-Million-Year-Old Rift is Reawakening Inside One of Africa’s Oldest Landmasses Discover Magazine Study detects ocean forming rift in Botswana Weekend Post Ancient rift reactivated in Botswana after 100 ",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Live Science",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2lkMm9JUDgzbVNqbUZpYUdGcEEtd1FnMGd0dENfbWJDSnhiVU4xdFRHWDU3Mmo2TFBYajBUTVFlOWZHSWZhQ2oyM3lvRm1zT25Za1Y0b2ZZUFBaWlF5QkYybkNhV1FiaFRoLVAzcjB4Sm55bUxnTm1TX1ZKMi1oektLSXJ2OGQ3NHNldjVWbTNfN1cwOEE0OGQ1MUp4Q1hqTzBjQVFVS0h4VTZiQTNpX0hrUXV1Y1pZa2VfX1JGWHhrc1RmVkZSd1N3?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "China’s Tianwen-2 probe collects first samples from Earth’s quasi-moon asteroid",
+    "summary": "South China Morning Post Tianwen-2 collects first samples from tiny asteroid Kamo’oalewa SpaceNews China collects asteroid sample from 2016 HO3 Kamo’oalewa EarthSky China's Tianwen 2 probe retrieves samples from asteroid",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNUk5bS1XQVl0TGJ4RnljRS1FaE4xcng0VEIzQkp5bTRSaHAxdEk4ZTlqUVdnUFd1X0tHbVBUZTN5UXltRzlhUmF3SzdtTGlyeTFKeEtKSmpsMVNkeFpUM0FMVDktZWlkZm1zdG4zYVRHdWgzUlZjNTdHeTE4OEZ1a0lBN3lxVlBQakZ0RzB0NVFnME9Nbk9ndjNGNGJoaDgyVnRrWFRwQnFieVlmNWhkUENQRndPNnpaMzJEaHRwN0V1eHprNUQ5ZmJ30gHKAUFVX3lxTFBjTzloMktWU002V3doNVhyd0FVNEhGS1BaRnVpSTJ2SlpZcV9WdTNpeWw2SlpKYmc0d2VoNVByYW9qQW9GYUlURWVPTE81SXd4SXNsTlcxUVdsQ2ljVDdoVEFJQVdnei0tOFJPd0t4VW9VQmFsR3pfTzFUbXV1VFlVTUVGYkszVjFoeDV3NmR2SzZTYU1HcTFKQjNBNVZyak9IU2x0QVl3RlFiMUpiMno2dVBMRHN2TkEzdVBLcVRGWkU3NVNHVnl4SVE?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Another New York Child Dies Amid Measles Outbreak",
+    "summary": "Newser U.S. measles cases near 7,000 as New York reports a second death The Washington Post A Second Child in New York Dies After Contracting Measles The New York Times Unvaccinated child dies from measles in Seneca Coun",
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Newser",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVppNFU3X3EyMnNNVHVwQjROT1VnMUlGMVBDakFvN0VWb0xqdUNrUjhlcDZLOEctei1aUDI5Rk9DQnN5SVhLVjBLYzBidDJWWnU1aUd4clAwUm5fcFVtQWNZYW5ILVBVZlBkQ0lxbENWcmdTTGk5NTdtdVRDb050TWxOaU1TbzJJeXFqSlVWcUJIRHFrQXVfbGNydGk?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "chinese": [
+   {
+    "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
+    "summary": "东方财富网 在Google 新闻上查看更多头条新闻和观点",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZmhkdi1UQXRSMzNDZVhyYjZsajJKdnBnLWpaN0tZRFRNNXdNMHNfQ2wxY2l5b3FoN05BSjYzVU9DaUJ5SEZzeUp6czdMQ2s4YU8yU2hlRGJILUJ3OW1WMVkwNXZCdw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "13投票所與何欣純同票！江啟臣喊話中選會：調查並說明",
+    "summary": "Yahoo新聞 13處投開票所「票數和何欣純一樣」 江啟臣回應了 三立新聞 台中「普發現金5萬」？何欣純：有盈餘、不舉債就分紅給市民 UDN 何欣純：小內閣考量能迅速上手 有專業、行政歷練 Rti 中央廣播電臺 台中普發5萬何時領？何欣純「沒發就罷免」約1433億＝近4年社福預算，1700億三大財源哪來？ 遠見雜誌",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZnVILTR5TWVsTkNyclV3SWZPOHZKWmc3N2dhZ0t4eXpxNjRsbkFTdGxaUnhBRlJDWVg3ajJnOHJpSmQzWEtSaUhxaHhldTdoS0huZkhsXzRWVVFMNmpkR1VZbjRIMzNTaWNsMEFJWnhodUN3ajNQZUtuNTN2eDFZVDdNSGFBeDFIRTlPOFR0X1UzSlFHb184NVl0YzVjVjNFY1NTZWQ3WUJMamJuNEUxdzN5bWdKSnlkbDVIVTE3dDE4cWgyWEU5eGtyT2JncFpvZzFCYi1RMldNc3RCQk9PY3VWUmhTYmp5MUQ1aTBXeXlkMlNQd2J5eVVnUjl3enNyT2RJVlYwaXlaeWoxZlF2amtBdlREemN3SFAteVFQRjJJQlB0aHZCRE9Za3Y2V1ZqNWQ1Q2lOX3VINWtJRy1EOU5ONEI3cThlTWlrb2dGUDBaZVFYaGxISWpTWnlPcUFC?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "回合制戰術Roguelite 遊戲《影之石》核心團隊訪問打造無止盡遊玩樂趣《Shadowstone》",
+    "summary": "GNN 新聞網",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "GNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hbTRHRFBBdzgtWkxod1ViUUlEbGhYNi1MSlg1MG1XM2NVN0VNUUFQX1NwVklMVjZXbGx1NjVIeEwwa1BJTEVuYnpmLTQ4TmlseVh3eGNsVWY?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "张展硕200自预赛从第8追到第1，短池世锦赛收官日为何能越游越快？",
+    "summary": "新浪网 短池世锦赛：男子800米自由泳赛况 凤凰网 中国游泳队 手机新浪网 张展硕：胜负无痕 新华网 短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕 新华网",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "新浪网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pTjNKdldvd01RRzdZNWRrd0J2dnhsYTN5Y1M1N3BEcEdNVmFaZ2FEUFd6Y3NSelBRY3FOc1lCeTltTHhTSXFXNmhBSG1GY0d0YVFmRHVfQ0tlc09JYjBZWmk2TDJVa3gzSkJ6X0xabm9hNWhmNFZz?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "日本防卫大臣小泉进次郎妻子驾车撞伤6岁长子及一名保安，孩子轻伤，保安重伤",
+    "summary": "上观新闻 日本防卫大臣小泉进次郎的妻子开车撞伤6岁儿子及一名保安，保安被判定为重伤，日本警视厅介入调查 ThePaper.cn 日防卫大臣妻子 驾车撞伤儿子和保安 Sohu 曾被夸很会开车，如今 49 岁妻子撞伤保安，只被简单问询|小泉进次郎|泷川雅美|交通事故_新浪新闻 手机新浪网 小泉进次郎混血妻 开车撞飞6岁儿和警卫 马六甲人",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xN0lGNnJqNGYzQXJFekN6RnVoUEJJTy03ZkhrTy1PRTdlU2JOT296TzZEcEFFT2g1R0hxa0I4YnNMazV4WEZyeTRuMkpUdGJWMmUyZmlQMlNHQQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "74歲翁泡澡到一半「頭被壓進水裡」溺斃 38歲無業兒自首吐沉重原因",
+    "summary": "Yahoo新聞 人倫悲劇！缺錢支付長照費 日男溺死老父被捕 自由時報 「養兒防老」成空談？日38歲男怕照護費成負擔 浴缸溺殺7旬父 | TVBS LINE TODAY 日本38歲無業男「把74歲老父按進浴缸溺斃」！ 憂長照拖垮生計 ETtoday新聞雲 「養兒防老」成空談？日38歲男怕照護費成負擔 浴缸溺殺7旬父 TVBS新聞",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPRzBZcUhxUlpRX1RnN0lIbFVPRjJzTEx6SnFPenZpanRyVFVFZ1FKaVptbFUyeGQ4akZrMzc3N1F0VlpmelBmVmxKWjZDMURwd1VxenlKNGZDZDdxLVU5LWFIeDVmRDlOczZad05QeHZ6QV9WcVUyMXNFQzNoWlRndnF6MU95RVhLd24wZlE4T1Zjang5Z28tYmVLb0VjbkRtMWM2X1JlSTlRaW5Xd3pqcVdJZVg4dVdjdHk5MmVWWGxJeWw0RTI4TEVuS3hwUElqdGh6XzJaWlVsUDZHWjBQclExTXpFNUxtLWR0SjNpeFdQRVZaNlQ3Vmhvel9wMktZN3QwVkVIUnJuMVlyZ2ZDVDNNcnlua0JhRElKOHJaUWp4NlVZWUhWNDhGVDZUYTBJVEhIQ25fMk9DWGZTTzd1N2s5VHgtNVJLSUdDekNFRVBKWVZLbThvQnRYWDVVcWFzcWE0MVRQSk5pUk5YZHRfd1ludmt1dEpLejVSUjNGa1RaWjFEYlBGSTlR?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "北京降雪将影响周一早高峰出行 雨雪天气致路面湿滑",
+    "summary": "中华网 雪落满红枫与绿枝，才懂为何总盼一场江南大雪|北京_新浪新闻 手机新浪网 出行注意！北京发布暴雪、道路结冰双预警 央视网 别光等故宫了！门头沟的雪景同样惊艳 Sohu 北京升级发布暴雪黄色预警 出行安全提示请收好→ 中国日报网",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "中华网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VUnVKZEZ0V3BGbkpIWENmVUxYTGdVUXVsWWpydVYzWDF2M0s0QVF5eTVhS3o2OUlIWkNYN2U1NVhKUVBVanZFUGVUajJoVllmbUl3OTBHN0ZOMFJIUmNlQXpLS3Z5VF9haGhicjE2MVc?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "伊朗称一油轮在霍尔木兹海峡以东区域起火",
+    "summary": "央广网 在Google 新闻上查看更多头条新闻和观点",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "央广网",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZmtvdkNhNVdPaTlKSm1rY29TdmV0c1RuX091NVN0OVE2dXUxU2tINGVrVmdjRTlQUWVvMDlSclRiTTBQT0stV3dEUjI2MlRNb0ZiTDhjejdYMGpyWnk0bWVjbWF4LWZMQXdXZ2lVaHJTX2VmMFE?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "沈海高速福鼎段吉坑隧道恢复单车道通行 后续将加快修复",
+    "summary": "新华网 隧道火灾距逃生通道仅65米，涉事巴士公司一年半已被罚29次(含视频) 财新 福建省安全生产工作部署会召开 央视网 吉坑隧道事故致26死，律师：货车司机或判7年以上刑期 凤凰网 福建宁德市委书记：全力配合做好事故调查，尽快查清直接原因 新浪财经_金融信息服务商",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "新华网",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeThGM0NMcF9hNTlWS1JTMWNKNHNkV0lZNmJjVnJlMk12ejk2aDM1cXBVczNEX19ubFo2SlNkbW9mb19DNVQ4Yzd2UDBZQnpUUkhSUlF1TFNVN1JBZk8weVZ3QzFsVnFMZ2M3QzNBdnhWcEZreE0yMEwwMlgtM19MdHByY3lwZw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "2026腾冲科学家论坛：科学家与企业家“同题共答”",
+    "summary": "中国科技网 系列活动 | 高原湖泊保护治理与绿色发展愿景研讨会在云南腾冲举行 新浪财经 在极边之城“智创世界 绿引未来” 人民网 借智聚力，看“科创天团”如何献策活力云南 ThePaper.cn 刘奇凡会见腾冲科学家论坛外方嘉宾代表- 中国日报网 China Daily",
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UWFROYllDOW5QODZpeFJaNFp5Ml96NkFrZ1FHV2xHdEU1UVpicHREalk2NWlwOGZOelVRN2lUeXEyUFVKMkxyMGxQdDd4RDBkXzk3dUFJYndTT1FJc1A2bzVoVnItaGU3bEtNZFZfQ3Q?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "culture": [
+   {
+    "title": "lazio vs atalanta",
+    "summary": "",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Google Trends US",
+      "link": "https://trends.google.com/trending/rss?geo=US",
+      "platform": "trends"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
+    "summary": "ESPN How Shedeur Sanders has a real chance to lead the Browns to playoffs and make a case to be their franchise QB: Mary Kay Cabot Cleveland.com Report: Deshaun Watson likely to miss entire 2027 season NBC Sports Shedeur",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "ESPN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2MwQVNnOU1Bc1ZLX3NCRkNrSnIzTGxOWFNjSUQweWthZlRIdE1DT2NPSkdUR2FWYWIyWWptY0RiU0Y0cWtBQk1kaXZPTjRmd2FlSjRWSVp2Vng2THhFMVZLVnNyaklFRkdyTmtQWnotTEltMzcwenlBaXlxbUo0T09VNk02cDlCenBsMjRxRjZDOWF2d1NZ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Enough with the Millennial Austen Adaptations",
+    "summary": "The Free Press 'Pride and Prejudice' Adaptations, Ranked From Worst to Best Time Magazine Talking Love, Lust and the Sweaty Filming of the New ‘Pride and Prejudice’ The New York Times Emma Corrin and the Pride and Prejud",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Free Press",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QTkRCMHZUbzFiUWVjRndiU2pfTHVHM1ZrdEtnNW93VnBwNEJuaGFLWGcxbjBrZzA4UndqNVdUU2ZacUZLS3JkcUJibE1qX1hnZnlNaHUtejJtdzRTWmtjMGdYci1HUHlnY29CaXFoZEk0NUJWcnlERQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\"",
+    "summary": "AP News Pope at Concert with Poor: Let us recognize God in the least and serve them Vatican News Jennifer Hudson highlights faith ahead of Vatican Christmas Concert EWTN News Jennifer Hudson says Christ is the 'greatest ",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelFJZ01OUUFhZy16RGE2bmpvWGgzTkI1M2RhREUtdUFoMXQ4bHB4bDlranFhdmxDMDFDMkNVY0R0eWYybUNSdEZ4RThKaUx3aElTa2xMUWNPN1lqT0RXWHFCRVRlNmRuR3k2V0VNVEVzZFlXZHAwWkVTczNiUU80bVpNYllsdDRwM01rVk1IVFZoM2U1Z3U1U0dONkZpSDFYTTRMdFRUNA?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "David Benavidez massacres Michal Cieslak in just 3 rounds to unify 3 cruiserweight world titles",
+    "summary": "Yahoo Sports David Benavidez adds third belt in dominant win, puts Jai Opetaia on notice ESPN Benavidez Dedicates his Win to Phoenix Arizona Yahoo Sports David Benavidez demolishes Michal Cieslak for third cruiserweight ",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXZtbW1HbUZaLThLZk9OeEJYWkZlUlBUVzlLTXRIXzRLQ09OWE1TY1BMOFJ4Q1BBRHVWeDlSeGxzb3ZKWDRxVFpOSDdFM0otOGZUekdqTFRvVFJaNjlfelVaZTU3am1IT1lWdUxGb1A2OFBWSXg3YVMwcFphaUx3S1FPT0treG1TZDVLX1lNb3RjSEtiWjhSM29DTlZGT3NCSldFcG1xZVU2bkpUdFU4UGxoUGo5Q1VYVWxQMXoyUGNob0dsTk1KelIxWDQ0MlJiTkJ1WkpLS0E5bF9tZk1nTndUNlVCSEI4b05v?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
+    "summary": "Variety Kate McKinnon Returns as Elizabeth Warren on ‘SNL,’ Grinds on Bowen Yang’s Jensen Huang to ‘It Wasn’t Me’ Parody Song (Video) IMDb 'SNL' Weekend Update Roasts Jensen Huang's Testimony, Melania Trump's Christmas D",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Variety",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWJucGRrQlhOaXVHY3pFX1E2Q2RmMU50dnVUczRFaXNmdEZiYW5PeXNmckFBb1FLUmdMZ2NvNUt6U3pBQmVwdFFjSGZYVUt4Qzh5bXRlS3ZSVWxWanE5Q3ZrNXlNTHBUaHQ0am84bDE4MzBIS0tIU2Z4M25YdVY4Ui0wcDQ5SC1uUXJMaVR2YUZZcnJ2UV9fMjllV3JvOV9pRTdOaXhB?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "49ers QB Brock Purdy will start against Giants after flying to New Jersey",
+    "summary": "San Francisco Chronicle 49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants ESPN Is Brock Purdy playing today? Latest updates on 49ers starting QB USA Today QB Brock Purdy (personal) not traveling with 49",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "San Francisco Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZBaUJPSVZQVDlCd0diTzF4UDNXdHlYbzZNQkR4UEoxOFY3VEs5dFQ2SGdCV3JXUmlxNXpVaktFRUQwU2VVSEhLLWtHbFJyWmc3TEtXV2ZYcW9KT2FrU00xVkVYLUg2dmJENUJNMEJsbWJKdFZQczdEUFRhWWM5enh5ZzlNcVdyVU44LS1UZ1BCcVEwUVkxZnN2TWN5QWdLWXFuUUhtaDVXQWlUN1ZZUA?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "Roscoe’s House of Chicken ’n Waffles shutting down, chain announces",
+    "summary": "Los Angeles Times LA staple Roscoe's House of Chicken 'N Waffles announces closure of all restaurants ABC7 Los Angeles Iconic Los Angeles restaurant Roscoe's House of Chicken 'N Waffles suspends all operations after 50 y",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1M1VXUyZDFmRGZ3dkdnN21oSkZ4ZTNQUXN5SmlMd1BTSmVzcHJQbnZHYmVwbGVHZkttRGdRTC04V0hQY19YNGJzM3lIa2l3UUJpYmdSZjVLYThCaHpmcHk4UE9SZEcxaXRmaTBuWVJJUjRsbTk2SW5pYUt4eHFySHRuZjdHSEQ3V0ZwMFVSblhoZC1yLTR1ZUhTR2x4cHJwQ3JLUGdaUU5iSjJFcUlkNnd1YU5YbTg?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "NFL fines Saints, Tyler Shough, coaches $550K for delaying game after QB injures shoulder: Sources - The Athletic",
+    "summary": "The New York Times NFLPA pushes back against $50,000 fine for Tyler Shough delaying game by taking knee when injured NBC Sports NFL Makes Controversial Judgment on New Orleans Saints Yahoo Sports Sources: QB Shough fined",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWZacGZaV09FenBHOVM4VmVITTlWNm9mVk1IaTEycmpLV1FrMmtpUFRnNEJVWkttVHRNOG8za0NOcEFoS3dJaGhITGthTExSWFVIeERpYWFqUXlpalpyTkh3MVI4d3lFSjhMT0hobVZKNTJQTG5QS0ZFLTF4TGZkQ3FDRWhzWFVLamR4cWhVVzFCZERKZDZfdUVoS0M?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "title": "NBA Cup Best Bets for Trail Blazers vs Grizzlies (Saturday, Dec. 5)",
+    "summary": "Action Network Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals ESPN Find Portland Trail Blazers-Memphis Grizzlies NBA Cup Discussion Here! Blazer's Edge Cam Spencer and the Grizzlies continue their quest",
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Action Network",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHNpYk1HbDc5YXJCdVFGcGVEbGFiUzJYbXN1c2ZKZkY3UkJLbEtweWx4Sk1ma3pSTjVFazFYb0dHMnEzYXpwQlhXMFF3ZEh2ZVZHNk5uUzJGZVNpNTh2RWJZa3FhREFYRlVVY2JCRGF5cURJejRqLU5rTDQyUUt3TG5yUlk5LW1aS1JzbUZQS2RlX3RidlVhRWgtdkxXRkZRMjIwVWk4OXVzZWZPQjVoTFlKNnM?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 1
+   }
+  ]
+ },
+ "videos": [
+  {
+   "title": "Why one AI investor fears human extinction 'within years' | BBC News",
+   "channel": "BBC News",
+   "link": "https://www.youtube.com/watch?v=mj8bAWEsiHc",
+   "thumbnail": "https://i.ytimg.com/vi/mj8bAWEsiHc/hqdefault.jpg",
+   "summary": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development. Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artifici",
+   "why": "",
+   "views": 272777
+  },
+  {
+   "title": "Mr ChatGPT: Has AI changed education forever? | BBC News",
+   "channel": "BBC News",
+   "link": "https://www.youtube.com/watch?v=IzIC8go5oKQ",
+   "thumbnail": "https://i.ytimg.com/vi/IzIC8go5oKQ/hqdefault.jpg",
+   "summary": "Can AI make children smarter, or is it making them dependent on technology? The UK government has announced the biggest overhaul of England’s curriculum in a decade, putting AI literacy at the heart of education. But as classrooms embrace artificial intelligence, a bigger question emerges: are we pr",
+   "why": "",
+   "views": 114516
+  },
+  {
+   "title": "Can Jensen Huang survive as Nvidia boss after Congress grilling? | BBC Americast",
+   "channel": "BBC News",
+   "link": "https://www.youtube.com/watch?v=YELXcxP7Dr8",
+   "thumbnail": "https://i.ytimg.com/vi/YELXcxP7Dr8/hqdefault.jpg",
+   "summary": "In a fiery three-hour hearing on Thursday, Jensen Huang faced fierce criticism from Republicans and Democrats in front of the TV cameras. Did he do enough to save his job as Nvidia CEO, and has the hearing doe anything to ease concerns over US national security? In his first public testimony since h",
+   "why": "",
+   "views": 82068
+  }
+ ],
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T13:44:39.258186+00:00",
+ "stats": {
+  "items": 309,
+  "sources_ok": 32,
+  "sources_total": 36,
+  "failed": [
+   "The Guardian",
+   "Reddit r/worldnews",
+   "Reddit r/technology",
+   "Reddit r/science"
+  ]
+ }
+}
