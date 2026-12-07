@@ -4,13 +4,13 @@ from __future__ import annotations
 import argparse
 import json
 import logging
-import os
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import DATA_DIR, load_config
 from .fetch import dedupe, fetch_many, fetch_rss
+from .llm import pick_provider
 from .render import save_brief_json, write_site
 from .summarize import all_events, build_brief, stamp
 from .youtube import attach_transcripts, load_cache, make_fetcher, save_cache
@@ -35,7 +35,7 @@ def save_history(history: list[dict], date: str, titles: list[str]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="生成每日简报")
-    parser.add_argument("--no-ai", action="store_true", help="不调用 Claude，只列原始标题")
+    parser.add_argument("--no-ai", action="store_true", help="不调用 AI，用免费模式")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
 
@@ -60,14 +60,12 @@ def main() -> int:
 
     history = load_history()
     recent = [t for h in history if h["date"] != date for t in h["titles"]][-120:]
-    use_ai = bool(os.environ.get("ANTHROPIC_API_KEY")) and not args.no_ai
-    if not use_ai:
-        log.info("未使用 AI（没有 ANTHROPIC_API_KEY 或指定了 --no-ai）")
+    provider = None if args.no_ai else pick_provider(cfg)
+    log.info("AI：%s", provider or "不使用（免费模式）")
 
-    brief = stamp(build_brief(items, recent, cfg, use_ai), date, now, report, len(items))
+    brief = stamp(build_brief(items, recent, cfg, provider), date, now, report, len(items))
     save_brief_json(brief)
-    if brief["mode"] == "ai":
-        save_history(history, date, [e["title"] for e in all_events(brief)])
+    save_history(history, date, [e["title"] for e in all_events(brief)])
     out = write_site(brief)
     log.info("✓ 已生成 %s", out)
     return 0
