@@ -1,17 +1,19 @@
-"""用 Claude 把几百条原始内容合并成“事件”，写摘要、分类、排重要性。
-没有 API key 时退回“原始标题模式”。"""
+"""用 AI 把几百条原始内容合并成“事件”，写摘要、分类、排重要性。
+没有配置 AI（或调用失败）时，改用不需要 AI 的免费模式（cluster.py）。"""
 from __future__ import annotations
 
 import logging
 from datetime import datetime
 
 from . import CATEGORIES
+from .cluster import build_free_brief, video_entry
+from .llm import call_claude, call_gemini
 
 log = logging.getLogger(__name__)
 
 SYSTEM_PROMPT = """You are the editor of a private daily news brief. The reader wants to know what happened in the world in the last day across ALL domains: world affairs and politics, technology and AI, business and markets, science and health, the Chinese-speaking world, and culture/entertainment/sports.
 
-You receive raw items (news articles, Reddit/Hacker News posts, trending searches, YouTube videos), each with an id like n12 or v3. Build the brief by calling the publish_brief tool exactly once.
+You receive raw items (news articles, Reddit/Hacker News posts, trending searches, YouTube videos), each with an id like n12 or v3. Build the brief and return it in the required structured format, exactly once.
 
 Rules for events:
 1. Merge all items about the same story into ONE event, even across sources, platforms and languages. List every related item id in item_ids.
@@ -26,6 +28,12 @@ Rules for videos:
 - Pick up to {n_videos} of the most worthwhile YouTube videos (v-ids only): substantive, informative, not just a short clip of a story already covered.
 - summary: 3–4 sentences on the key takeaways, in the video's own language. Use the transcript when provided; otherwise rely on the title and description and do not invent details.
 - why: one short phrase on why it's worth watching, same language as the summary."""
+
+JSON_INSTRUCTIONS = """
+
+Output format: reply with ONLY one JSON object (no markdown, no commentary) in exactly this shape:
+{"events": [{"title": "...", "summary": "...", "category": "world", "importance": 7, "item_ids": ["n1", "n5"], "is_update": false, "previous_title": ""}],
+ "videos": [{"item_id": "v2", "summary": "...", "why": "..."}]}"""
 
 
 def build_tool() -> dict:
@@ -93,6 +101,10 @@ def format_items(items: list[dict]) -> str:
         lines.append(f"  {it['title']}")
         if it.get("snippet"):
             lines.append(f"  > {it['snippet'][:300]}")
+        if it.get("related"):
+            lines.append("  also covered by: " + ", ".join(r["source"] for r in it["related"]))
+        if it.get("points"):
+            lines.append(f"  Hacker News points: {it['points']}")
     lines.append("\n## YouTube videos")
     for it in vids:
         lines.append(f"[{it['sid']}] {it['source']} · views {it.get('views', 0)} · {it['lang']}")
@@ -126,9 +138,7 @@ def select_items(items: list[dict], max_items: int) -> list[dict]:
     return picked
 
 
-def call_claude(items: list[dict], history_titles: list[str], cfg: dict) -> dict:
-    import anthropic
-
+def build_prompt(items: list[dict], history_titles: list[str], cfg: dict) -> tuple[str, str]:
     b = cfg["brief"]
     max_events = b["top_n"] + b["per_category"] * len(CATEGORIES)
     system = SYSTEM_PROMPT.format(
@@ -141,22 +151,7 @@ def call_claude(items: list[dict], history_titles: list[str], cfg: dict) -> dict
         f"Previously covered events (last few days):\n{prev}\n\n"
         f"Today's raw items:\n\n{format_items(items)}"
     )
-    client = anthropic.Anthropic(max_retries=3, timeout=600)
-    resp = client.messages.create(
-        model=cfg["llm"]["model"],
-        max_tokens=12000,
-        system=system,
-        tools=[build_tool()],
-        tool_choice={"type": "tool", "name": "publish_brief"},
-        messages=[{"role": "user", "content": user}],
-    )
-    for block in resp.content:
-        if block.type == "tool_use":
-            usage = getattr(resp, "usage", None)
-            if usage:
-                log.info("Claude 用量：输入 %s tokens，输出 %s tokens", usage.input_tokens, usage.output_tokens)
-            return block.input
-    raise RuntimeError("Claude 没有返回结构化结果")
+    return system, user
 
 
 def _sources_for(ids: list[str], by_id: dict[str, dict]) -> list[dict]:
@@ -200,56 +195,28 @@ def assemble_ai(result: dict, by_id: dict[str, dict], cfg: dict) -> dict:
         it = by_id.get(v.get("item_id", ""))
         if not it or it["platform"] != "youtube":
             continue
-        videos.append(_video_entry(it, v.get("summary", ""), v.get("why", "")))
+        videos.append(video_entry(it, v.get("summary", ""), v.get("why", "")))
     return {"mode": "ai", "top": top, "updates": updates, "categories": categories, "videos": videos}
 
 
-def _video_entry(it: dict, summary: str, why: str = "") -> dict:
-    return {
-        "title": it["title"],
-        "channel": it["source"],
-        "link": it["link"],
-        "thumbnail": f"https://i.ytimg.com/vi/{it.get('video_id', '')}/hqdefault.jpg",
-        "summary": summary,
-        "why": why,
-        "views": it.get("views", 0),
-    }
-
-
-def assemble_raw(items: list[dict], cfg: dict) -> dict:
-    """无 AI 模式：按分类列出最新标题，原文语言照搬。"""
-    b = cfg["brief"]
-    news = sorted([i for i in items if i["platform"] != "youtube"], key=lambda x: x.get("published") or "", reverse=True)
-    categories = {}
-    for c in CATEGORIES:
-        picked = [i for i in news if i["category"] == c][: b["per_category"] * 2]
-        categories[c] = [
-            {
-                "title": i["title"],
-                "summary": i.get("snippet", "")[:220],
-                "category": c,
-                "importance": 0,
-                "is_update": False,
-                "sources": [{"name": i["source"], "link": i["link"], "platform": i["platform"]}],
-                "source_count": 1,
-            }
-            for i in picked
-        ]
-    vids = sorted([i for i in items if i["platform"] == "youtube"], key=lambda x: x.get("views", 0), reverse=True)
-    videos = [_video_entry(v, v.get("snippet", "")[:300]) for v in vids[: b["videos"]]]
-    return {"mode": "raw", "top": [], "updates": [], "categories": categories, "videos": videos}
-
-
-def build_brief(items: list[dict], history_titles: list[str], cfg: dict, use_ai: bool) -> dict:
-    if use_ai:
-        selected = select_items(items, cfg["llm"]["max_items"])
+def build_brief(items: list[dict], history_titles: list[str], cfg: dict, provider: str | None) -> dict:
+    if provider:
+        selected = select_items(items, (cfg.get("llm") or {}).get("max_items", 300))
         by_id = assign_short_ids(selected)
+        system, user = build_prompt(selected, history_titles, cfg)
         try:
-            result = call_claude(selected, history_titles, cfg)
-            return assemble_ai(result, by_id, cfg)
+            if provider == "gemini":
+                result, engine = call_gemini(system + JSON_INSTRUCTIONS, user, cfg)
+            else:
+                result, engine = call_claude(system, user, build_tool(), cfg)
+            brief = assemble_ai(result, by_id, cfg)
+            if brief["top"] or any(brief["categories"].values()):
+                brief["engine"] = engine
+                return brief
+            log.error("AI 返回的内容是空的，改用免费模式")
         except Exception as exc:  # noqa: BLE001
-            log.error("AI 归纳失败，改用原始标题模式：%s", exc)
-    return assemble_raw(items, cfg)
+            log.error("AI 归纳失败，改用免费模式：%s", exc)
+    return build_free_brief(items, cfg)
 
 
 def all_events(brief: dict) -> list[dict]:
