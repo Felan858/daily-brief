@@ -22,6 +22,9 @@ TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
 CJK_RE = re.compile(r"[㐀-鿿]")
 NORM_RE = re.compile(r"[\W_]+", re.UNICODE)
+# Google News 的摘要里是“同一事件的其他媒体报道”列表：<a>标题</a> <font>媒体</font>
+GN_RELATED_RE = re.compile(r"<a\b[^>]*>(.*?)</a>.*?<font\b[^>]*>(.*?)</font>", re.S)
+HN_POINTS_RE = re.compile(r"Points:\s*(\d+)")
 
 
 def clean_text(text: str | None, limit: int = 500) -> str:
@@ -82,8 +85,24 @@ def fetch_rss(src: dict, since: datetime) -> list[dict]:
             suffix = " - " + origin
             if title.endswith(suffix):
                 title = title[: -len(suffix)].strip()
-        snippet = clean_text(e.get("summary") or e.get("description"), 400)
-        if snippet.startswith(title):  # 聚合源的摘要常常只是标题重复
+        raw = e.get("summary") or e.get("description") or ""
+        snippet = clean_text(raw, 400)
+        related: list[dict] = []
+        points = 0
+        if "news.google." in src["url"]:
+            # 摘要没有正文，只有相关报道列表 → 记下来，用来判断有多少家媒体在报道
+            for t, s in GN_RELATED_RE.findall(raw):
+                t, s = clean_text(t, 200), clean_text(s, 60)
+                if t and s and s != source:
+                    related.append({"title": t, "source": s})
+            snippet = ""
+        elif src.get("platform") == "hackernews":
+            m = HN_POINTS_RE.search(raw)
+            points = int(m.group(1)) if m else 0
+            snippet = ""
+        elif src.get("platform") == "reddit":
+            snippet = ""  # Reddit 的摘要只是“submitted by …”
+        if snippet.startswith(title):  # 有些源的摘要只是标题重复
             snippet = snippet[len(title):].strip(" -–—")
         items.append(
             {
@@ -97,6 +116,8 @@ def fetch_rss(src: dict, since: datetime) -> list[dict]:
                 "category": src.get("category", "world"),
                 "published": ts.isoformat() if ts else None,
                 "lang": detect_lang(title + " " + snippet),
+                "related": related[:6],
+                "points": points,
             }
         )
     return items
