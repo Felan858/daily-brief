@@ -31,6 +31,8 @@ section>h2{font-size:19px;margin:0 0 12px;padding-bottom:6px;border-bottom:1px s
 .event h3 .n{color:var(--accent);margin-right:6px}
 .event p{margin:0 0 10px}
 .event .prev{font-size:13px;color:var(--muted);margin:-2px 0 6px}
+.event .rel{margin:0 0 10px;padding-left:18px;font-size:14px;color:var(--muted)}
+.event .rel li{margin:2px 0}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--muted)}
 .meta .badge{background:var(--chip);padding:1px 8px;border-radius:999px;color:var(--text)}
 .meta a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted)}
@@ -96,8 +98,12 @@ def render_event(ev: dict, number: int | None = None) -> str:
     if ev.get("is_update") and ev.get("previous_title"):
         prev = f'<div class="prev">↪ 之前：{escape(ev["previous_title"])}</div>'
     summary = f"<p>{escape(ev['summary'])}</p>" if ev.get("summary") else ""
+    rel = ""
+    if ev.get("related"):
+        lis = "".join(f'<li>{escape(r["title"])} — {escape(r["source"])}</li>' for r in ev["related"][:3])
+        rel = f'<ul class="rel">{lis}</ul>'
     return (
-        f'<article class="event" lang="{lang}"><h3>{n}{escape(ev["title"])}</h3>{prev}{summary}'
+        f'<article class="event" lang="{lang}"><h3>{n}{escape(ev["title"])}</h3>{prev}{summary}{rel}'
         f'<div class="meta">{badge}{" · ".join(links)}</div></article>'
     )
 
@@ -138,15 +144,17 @@ def render_brief(brief: dict, prefix: str = "") -> str:
         parts.append(f'<section id="updates"><h2>🔁 进展追踪</h2>{"".join(render_event(e) for e in brief["updates"])}</section>')
 
     notice = ""
-    if brief.get("mode") == "raw":
-        notice = '<div class="notice">⚠️ 今天未使用 AI 归纳（未配置 ANTHROPIC_API_KEY 或调用失败），以下是各来源的最新原始标题。</div>'
+    if brief.get("mode") in ("free", "raw"):
+        notice = ('<div class="notice">🆓 免费模式：没有使用 AI。同一件事的不同报道已归在一起，'
+                  '“今日最重要”按报道的媒体数量排序，摘要是原文导语。</div>')
 
     st = brief.get("stats", {})
     failed = st.get("failed") or []
     failed_txt = f"；未成功：{escape('、'.join(failed))}" if failed else ""
     footer = (
         f"<footer>共抓取 {st.get('items', 0)} 条内容，来源 {st.get('sources_ok', 0)}/{st.get('sources_total', 0)} 个可用{failed_txt}。"
-        f"<br>生成时间 {escape(brief.get('generated_at', '')[:16].replace('T', ' '))} UTC</footer>"
+        f"<br>整理方式：{escape(brief.get('engine') or ('AI' if brief.get('mode') == 'ai' else '免费模式'))} · "
+        f"生成时间 {escape(brief.get('generated_at', '')[:16].replace('T', ' '))} UTC</footer>"
     )
     toc_html = '<div class="toc">' + "".join(f'<a href="#{a}">{escape(t)}</a>' for a, t in toc) + "</div>"
     header = (
