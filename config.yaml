@@ -10,8 +10,12 @@ site:
   timezone: "America/New_York"     # 简报日期按这个时区计算
 
 llm:
-  model: "claude-sonnet-5-5"       # 想更便宜可改为 claude-haiku-5-5
-  max_items: 350                   # 每天最多送给 AI 的条目数
+  # auto：配置了 GEMINI_API_KEY 就用 Gemini（免费额度）；配置了 ANTHROPIC_API_KEY 就用 Claude（付费）；
+  #       都没有就用免费模式（不用 AI）。也可以写 gemini / claude / none 强制指定。
+  provider: auto
+  gemini_models: ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-lite-latest"]
+  claude_model: "claude-sonnet-5-5"
+  max_items: 300                   # 每天最多送给 AI 的条目数
 
 lookback_hours: 26                 # 抓取最近多少小时的内容
 
