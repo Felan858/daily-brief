@@ -1,0 +1,1193 @@
+{
+ "mode": "free",
+ "engine": "免费模式（不用 AI）",
+ "top": [
+  {
+   "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
+   "summary": "His influence spanned comics, films and streaming series. He was 69.",
+   "related": [
+    {
+     "title": "Frank Miller, creator of Batman ‘Dark Knight Returns’ comics, dies at 69",
+     "source": "The Washington Post"
+    },
+    {
+     "title": "Frank Miller ushered in a dark new era for superheroes and changed the genre forever | Steve Rose",
+     "source": "The Guardian"
+    },
+    {
+     "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+     "source": "Reuters"
+    }
+   ],
+   "category": "world",
+   "importance": 0,
+   "is_update": false,
+   "sources": [
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+     "platform": "news"
+    },
+    {
+     "name": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+     "platform": "news"
+    },
+    {
+     "name": "AP News",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "Hacker News",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+     "platform": "hackernews"
+    },
+    {
+     "name": "Deadline",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3cVB5akNzWjJjM0NPWTdGNmJXYnhWYlNQck1JMkhaVWZCdzFaenJfWUduQno4TFFZSEtCNTNUQTJrOXAza1RNT3VrdEVJMnJDWHZJY211QnVjUGdwdkNWbm9uUlFrcDBYSFE?oc=5",
+     "platform": "news"
+    }
+   ],
+   "source_count": 10
+  },
+  {
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+   "related": [
+    {
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "source": "blog.google"
+    },
+    {
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "source": "WIRED"
+    },
+    {
+     "title": "Devs guide to Nano Banana 3",
+     "source": "Google Cloud"
+    }
+   ],
+   "category": "tech",
+   "importance": 0,
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "platform": "news"
+    },
+    {
+     "name": "Hacker News",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "platform": "hackernews"
+    },
+    {
+     "name": "The Verge",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkN4dmtaX0J5cV9TSjJYWVlVc2RoUzhJSU1CMHpFalZ4ODhrRWlYa1pHZDJHeHBWYUVmMGVsSko4LW5BSUFCVjljSHhycWs0QlJoeEI2cnRVbGktdjJ4U3JZdGtfMHNjQWs1QVEteVRVREowdEhGc0FnWVhMR1RPZmJXZkltbWNOY2RYTQ?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "platform": "news"
+    }
+   ],
+   "source_count": 7
+  },
+  {
+   "title": "Far-right party takes power in a German state for the first time since World War II",
+   "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
+   "related": [
+    {
+     "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+     "source": "The New York Times"
+    },
+    {
+     "title": "For the first time since World War II, a far-right party will lead a German state",
+     "source": "NPR"
+    },
+    {
+     "title": "Another far-right taboo in Europe has just been broken. It won’t be the last.",
+     "source": "CNN"
+    }
+   ],
+   "category": "world",
+   "importance": 0,
+   "is_update": false,
+   "sources": [
+    {
+     "name": "AP News",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+     "platform": "news"
+    },
+    {
+     "name": "DW.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmx0SzBMRVJ0ZWE3bndLVmF4ejhPZ1NCQzRtOEZ5aGpFaHJBdUU5SUxiX2RiaF9YdXpqTmRLZUVqbHhtcW5lQzhkTEFvU1B5aTNtRmlua2pVMXdqenJJalNlcEtxb3A3bTRPRFlOQUJzSFBxNFJYY2N2bGNPd29RMGJ0dkZuRy1xY29sQWRuQUJrRUdVUnJjMk1FeDJYdkd5UG5DbW4wcVg?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "platform": "news"
+    },
+    {
+     "name": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "platform": "news"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "platform": "news"
+    }
+   ],
+   "source_count": 8
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "related": [
+    {
+     "title": "‘The exciting lane is wide open’: How AOC’s decision not to run for president has scrambled the 2028 field",
+     "source": "CNN"
+    },
+    {
+     "title": "AOC’s Senate bid has the progressive left scrambling",
+     "source": "Politico"
+    },
+    {
+     "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+     "source": "AP News"
+    }
+   ],
+   "category": "world",
+   "importance": 0,
+   "is_update": false,
+   "sources": [
+    {
+     "name": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "platform": "news"
+    },
+    {
+     "name": "NBC News",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "New York Times",
+     "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+     "platform": "news"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+     "platform": "news"
+    }
+   ],
+   "source_count": 8
+  },
+  {
+   "title": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine",
+   "summary": "",
+   "related": [
+    {
+     "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+     "source": "AP News"
+    },
+    {
+     "title": "Pakistan says air attacks kill dozens in Afghanistan",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Pakistan launches airstrikes in Afghanistan after attack on mining project",
+     "source": "VOA - Voice of America English News"
+    }
+   ],
+   "category": "world",
+   "importance": 0,
+   "is_update": false,
+   "sources": [
+    {
+     "name": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5",
+     "platform": "news"
+    },
+    {
+     "name": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
+     "platform": "news"
+    }
+   ],
+   "source_count": 8
+  }
+ ],
+ "updates": [],
+ "categories": {
+  "world": [
+   {
+    "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
+    "summary": "The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.",
+    "related": [
+     {
+      "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
+      "source": "CNN"
+     },
+     {
+      "title": "Asian communities from US to China remain rattled by deadly attack on Chinese chef in NY subway",
+      "source": "AP News"
+     },
+     {
+      "title": "13-year-old suspect in subway attack on 'Jacky' Liang Jie Cai 'wasn't being loved enough,' neighbor says",
+      "source": "Yahoo"
+     }
+    ],
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+      "platform": "news"
+     },
+     {
+      "name": "ABC7 New York",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWVIZlhSVFIwQWRWTmNNQmJpNWNZdVdYbXJGUUhIQ3NuMnFuZzFxRnl3SEF6SUdlWURJaU1fLTBsV21tdmJqd0dJVWNnVklZdUk5QW1qUXlvQ01qTm1qbHZCTEZwTnFrZUNzU0ZVcXZRdUVlR1g1U3Z5X000dnhOaGdueElucWhPNGJlQWloRWRFX3U5WHRpUjBEYlg1VlNGRVhwU3BhNHEwTlBJ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 6
+   },
+   {
+    "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+    "summary": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
+    "related": [
+     {
+      "title": "Supreme Court weighs the future of citizenship-related voter purges",
+      "source": "Axios"
+     },
+     {
+      "title": "Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote",
+      "source": "CNN"
+     },
+     {
+      "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+      "source": "NPR"
+     }
+    ],
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+      "platform": "news"
+     },
+     {
+      "name": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXUzMnQ5cWxhcDhSWG5UWUluMzhSUjBzRV8xRG1GWUhNZ0pMMU50WlhFcDhiUUREX0h3UDN4TmJTelhrcUFaZkR2NjJxLUVQVUZkYWdSSGs2RW53aWd0LVpPSnk5TFNvNzdlX1lJZkN6MlBpaVVicUFWeDdBcGhyVVpsVlg0YlFBeGc?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 6
+   },
+   {
+    "title": "China and Russia pledge closer security ties at Beijing talks",
+    "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+    "related": [
+     {
+      "title": "China and Russia to hold the 21st round of strategic security consultation",
+      "source": "CGTN"
+     },
+     {
+      "title": "Russian security chief says cooperation with China strengthens global stability",
+      "source": "Anadolu Ajansı"
+     },
+     {
+      "title": "Shoygu: Russia, China should synchronize over global threats",
+      "source": "Breakingthenews.net"
+     }
+    ],
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "platform": "news"
+     },
+     {
+      "name": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZmVyQ3g1SWp1am1QYmVrdVhuSTU5QzFaeEtKOWdhQ1NtSXZCUlg2SmktZWlKOTI3M1cxQXJvTE5XaEFKMzlpMVE0aU10dmMzQ0tYNzlHOWZHaHhYczUzamhqa0lPc1RrTl9tVkdId1JnODhZVGM1dE5TQlJCYnZ5blllR2VRblk0QnEzeG1ET0MwMk1NR2N6S3Nja2ZCclNqTVlqWVllZmE2dE9ldkQ0Wl91WTR1bmloNHEzSQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 6
+   },
+   {
+    "title": "Kelly Ripa reveals she forgot 1 major thing for her son’s wedding that even shocked husband Mark Consuelos",
+    "summary": "",
+    "related": [
+     {
+      "title": "Kelly Ripa, Mark Consuelos reveal son Michael got married",
+      "source": "Good Morning America"
+     },
+     {
+      "title": "Kelly Ripa reveals 'touch and go' beauty mishap at son's wedding",
+      "source": "USA Today"
+     },
+     {
+      "title": "Who Is Michael Consuelos’ Wife? Meet Kelly Ripa & Mark Consuelos’ New Daughter-in-Law Anjali Zaldivar",
+      "source": "IMDb"
+     }
+    ],
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Entertainment Weekly",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JVFFxTGlReFc4RVQtMWhiUlFsbEdWdDE3eDZfcldnRVFrdEFlZjFFcjh4NVZvYUpSaGNoQXVNVGtLSTdxX2F2YzU2VVV4cktvT1dfSnM4a0xBSDBLZU5UdFBGS1JkdFdsQ2Y2aXFBYWRMazd6ZXNyTHhmQQ?oc=5",
+      "platform": "news"
+     },
+     {
+      "name": "Page Six",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkdhaTV0S3VyUVB5MkNBUFhIR0RvQmlUT2QwekV0UFhSMzNaTEppX3dRdTRFek92UDJuVlFHNmJ4YmNTeGxoX2FtU01aU0taSXg4bEdveDRNai1LRWFIRXpKNWJEWERXSmpfUUNCRno1cXp3UjdrcDNMelBCQ0xsRDRRMW5RYzBQNC11V3dWTzNwdzVBRFF6b3NnbkFpdkNBTFlreG9NMHVSVlpHWFZmcms5c1k3MmRwbXplY0dzYWFUWlpHVEFzd3hodzVyV2g4TDRr?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 6
+   },
+   {
+    "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+    "summary": "",
+    "related": [
+     {
+      "title": "The Guardian view on Gadi Eisenkot: ending Netanyahu’s rule is only a start | Editorial",
+      "source": "The Guardian"
+     },
+     {
+      "title": "Opinion | Advice for Israel’s Next Prime Minister",
+      "source": "The New York Times"
+     },
+     {
+      "title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
+      "source": "Reuters"
+     }
+    ],
+    "category": "world",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDdpR0VFT2JXTEhKY1dMd2FUWHFFSVB2aTJ2NHljRUZTTWZBeXA0V1AxNDlLRFhsVDZMamktcm9mbWM1N3F6NzlKcjJoaGJkbF8wbzVkQl90QkRndUdvc1FfRXVscUhzVDN2Zk4wRDdVMEpZdUgxTDdhTE1DTjBLWU5WMEMyallEWVdKVy04bXUxVTc5dDJ4WTFyQkNVNWRfZ0ZZelQ3WkVOZ1UzN28tZ9IBtgFBVV95cUxOZ0MyaHJRZVNOeUVMQ3lzNU56MlBITTd0YUtpV2g4Q0ZLUGkzY0hpdFdMaHZSaTFmdWFmQ0ZheUFmRnlCcmhzNTg4TmdwUDRSaEdaRmFiNWNYamFhcGhTNHFXaDRxVTF2NXR4Y0stNzZkS0FVYl9KT2hQTnNvWlczMnNtU1BWdTFCbTV5b2RXMElaOHphZVVjQkF1ejFNcElncmJ3LWNPLTd2TlJaSzc1MG1nM1JsUQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ],
+  "tech": [
+   {
+    "title": "Apple’s robot HomeView may launch next year",
+    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm",
+    "related": [
+     {
+      "title": "Apple targets 2027 release for AI tabletop robot",
+      "source": "Crypto Briefing"
+     },
+     {
+      "title": "Apple's Robotic HomeView Smart Display Nears 2027 Debut at Up to $1,000",
+      "source": "BigGo Finance"
+     },
+     {
+      "title": "Apple’s Robotic HomeView Could Cost Up to $1,000 US: Report",
+      "source": "iPhone in Canada"
+     }
+    ],
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Verge",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "platform": "news"
+     },
+     {
+      "name": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Brand-new PS5 games can ship on disc in 2028",
+    "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for thei",
+    "related": [
+     {
+      "title": "Sony Marches Forward With Killing PlayStation Discs, Giving Companies Less Than A Year To Put New Orders In",
+      "source": "Kotaku"
+     },
+     {
+      "title": "Rumour: Sony Sets Final Deadline for Physical PS5 Game Production",
+      "source": "Push Square"
+     },
+     {
+      "title": "PS5 Disc Ban: Sony sets publishers a final deadline – and the protests fizzle out.",
+      "source": "PlayFront"
+     }
+    ],
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Verge",
+      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "platform": "news"
+     },
+     {
+      "name": "Game File | Stephen Totilo",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTmRhZTR5UFR1M0l4anljUnlNZmJOaF9GWXRXNjlYcVo4WUlwUEtrdUNpdUpuRnZaTWlFT25lVE5ydlF0WGlNX0NfUjZLSDNNZEtjOUtUcG8xQmx1cms4S0RnNEdSOWJUZWc?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "The Super Hero Team-based PVP Shooter",
+    "summary": "",
+    "related": [
+     {
+      "title": "Avengers: Doomsday brings Cyclops' best costume and Steve Rogers' worst to Marvel Rivals",
+      "source": "Polygon.com"
+     },
+     {
+      "title": "Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode",
+      "source": "Insider Gaming"
+     },
+     {
+      "title": "Marvel Rivals Season 11.5 adds Dracula as Vanguard, Avengers Doomsday mode, and Christmas events",
+      "source": "GosuGamers"
+     }
+    ],
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Marvel Rivals",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVTZORF9PMVhCdXZiTXU3QlhOcXRQMHRNSmJ4MlJITFZRem5KLXV3VHNva2NjaEZhMmlkNGtWRkcwdEFaSGlaZWYxLUFEZTJsR1hyck5DWFJmTFl3eW5MUmhLSlAwQUU?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Android Auto widgets won’t work for many drivers, requires Android 17 or higher",
+    "summary": "",
+    "related": [
+     {
+      "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
+      "source": "ZDNET"
+     },
+     {
+      "title": "Here's your first look at the new Android Auto UI with a light theme and Quick Settings",
+      "source": "Android Authority"
+     },
+     {
+      "title": "Android Auto's new widgets could finally make your car screen useful",
+      "source": "Android Police"
+     }
+    ],
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORzd2MXBxbXlKNm8xVkhYNzcyN1pRbEM0X2U3a3ZBLUxCekl4WHdaLVZlMUpWd3JIQUxMcVdQU0I4dUNyaFlNOG1GTmVrTzZsN1RROEptcTUyUUlvZEM2N0xXaVZMcUdxVTNMZkgtamFsTG1xYmdCXy1SVkhDa3BwVGNzQU1xeUk2ZWdkY0dSV3phS1lRa0pYeHFLMWxqUGprWWQ3LUNCMjZ5TkJncmxyQ2Fn?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Windows 11 KB5135566 is out with modern Run and new features, direct download links for offline installer (.msu)",
+    "summary": "",
+    "related": [
+     {
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft Releases December 2026 Patch Tuesday Updates",
+      "source": "Thurrott.com"
+     },
+     {
+      "title": "Windows 11 26H2 is the first Windows 11 version I'd recommend to Windows 10 holdouts",
+      "source": "How-To Geek"
+     }
+    ],
+    "category": "tech",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Windows Latest",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQkFtMkU0Y3QzU0VUdFFNT2ZZQVdKeUlqQ1VmWC0xaXlJdXZkdzdST3BpZFAtdmdUdHo3dFQ1ZG9zb2ktTXRrMDcxX3pjNkJPZjhJeUhjdGtoMHl6Rmo2TC1aYWhFQWlYZExYQ3hvNW1QakhieXRaZGpGT1NZc191MHNxYUlzMWxBdGxDVTRCRlAyWWVjMm5RaExTeVdZUkxLRm81QmgwODBwQUdrSU01cWlqS1ZBYnlIUHVaMjVPbE9Ud3hZRkIyOXVENDBpUDZPc3lVMzNWWXh4WUtuel9iUDA2eWZPY0RkNGpxVExZT0M0cE9BUzFVYm1Law?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ],
+  "business": [
+   {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+    "related": [
+     {
+      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+      "source": "The New York Times"
+     },
+     {
+      "title": "Nvidia Chips Diverted by Chinese Executive, US Says",
+      "source": "Bloomberg.com"
+     },
+     {
+      "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+      "source": "Yahoo Finance"
+     }
+    ],
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "platform": "news"
+     },
+     {
+      "name": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "US allows private assets to be included in 401(k) retirement plans",
+    "summary": "",
+    "related": [
+     {
+      "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "source": "CNBC"
+     },
+     {
+      "title": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street",
+      "source": "The Washington Post"
+     },
+     {
+      "title": "Warren blasts ‘risky’ Labor Department rule on retirement accounts",
+      "source": "The Hill"
+     }
+    ],
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblpEM3JEMmc0UGxFaElZN1RuWlE5RFA1dnJjZXN1a3pxNm5kU1BJRFpOOHdjLXppYUMzXzlnbjBFazVfNVp3N3dDWHYzeklRMHFvSFJZWm5ObHN0aGI5cHYtNTBQbXJiNC1INVFOT0QxMlFrRlRLRlVzNGFrQjVjTERWSlljd01hRUtBSFZJM2Y3OUp0eElPQzhPT2hFeV9NTWF4QlliSHhVUEJiWFJiMw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Urgent recall: Popular Post cereals pulled from major grocery stores",
+    "summary": "",
+    "related": [
+     {
+      "title": "Cereal recall affecting popular breakfast items",
+      "source": "NBC 5 Dallas-Fort Worth"
+     },
+     {
+      "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
+      "source": "ABC News - Breaking News, Latest News and Videos"
+     },
+     {
+      "title": "Berry crunch cereals sold nationwide recalled due to potential choking hazard",
+      "source": "CBS News"
+     }
+    ],
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "FOX 8 News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3FESDBQaUs5bGxuck1LdnJTRGUtR25qRXY0d3pxUEl0eHU5aFNRbHp0bzQzcmQwNURZa1JvaUhSeDI2NVNRM0JiMWZId25Oejd1cFdNcURsXy1aemp3N2RWeEJoUWxJWkozS2ZHc0dIcEF3UkRVYUJ4b01UT1UwS0Z2YjlxaXJEOVNocU9oY2dVQjJo0gGaAUFVX3lxTE5ndFBWX2lZWEhWX0ZRMm9xcnFveVR5WndwZC15aGFwZDFicDFlYTNkUkZlQzF6TUdiQ3dpZE5Gb1BQQWhSXzR2d0s4MFB1Uk9qaVFBU1loNWRkMzJ6cFpLNjF6WVplWjZ0djlBeExmUUZCampjUE5TZGZCX3hKTWk5bTBPUUQxUlpYbEFpZXJIeWRENkdiWFFqSnc?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
+    "summary": "",
+    "related": [
+     {
+      "title": "In-N-Out to pay more than $21 million after discriminating against disabled applicant",
+      "source": "Los Angeles Times"
+     },
+     {
+      "title": "In-N-Out loses $21M Calif. discrimination suit over use of a single crutch",
+      "source": "SFGATE"
+     },
+     {
+      "title": "Jury Awards 20-Year-Old Man Over $21 Million After He Accused In-N-Out of Disability Discrimination for Allegedly Revoking Job Offer",
+      "source": "People.com"
+     }
+    ],
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "summary": "",
+    "related": [
+     {
+      "title": "Anthropic bans Claude from work that could break encryption",
+      "source": "Politico"
+     },
+     {
+      "title": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
+      "source": "Bloomberg.com"
+     },
+     {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "source": "TechCrunch"
+     }
+    ],
+    "category": "business",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ],
+  "science": [
+   {
+    "title": "5 heart attack and stroke red flags may appear decades before an emergency",
+    "summary": "",
+    "related": [
+     {
+      "title": "Cardiovascular risk-factor and biomarker trajectories diverged up to 3 decades before first cardiovascular events in pooled cohorts",
+      "source": "2 Minute Medicine"
+     },
+     {
+      "title": "​4 risk factors linked to 99% of heart attacks and strokes; study reveals warning signs people often miss​",
+      "source": "The Times of India"
+     },
+     {
+      "title": "Scientists Outline Warning Signs That May Help Predict a Heart Attack Up to 30 Years in Advance",
+      "source": "Yahoo Health"
+     }
+    ],
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Fox News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+    "summary": "",
+    "related": [
+     {
+      "title": "Astronomer discovers new dwarf planet with Anthropic’s Claude",
+      "source": "Scientific American"
+     },
+     {
+      "title": "Toronto student used Claude to find a 700-900 km dwarf planet candidate",
+      "source": "MLQ.ai"
+     },
+     {
+      "title": "Claude Dwarf Planet Candidate: Found in Under 5 Hours",
+      "source": "explainx.ai"
+     }
+    ],
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "China’s Tianwen-2 scoops up sample from Earth’s ‘quasi-moon’",
+    "summary": "",
+    "related": [
+     {
+      "title": "Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid",
+      "source": "The New York Times"
+     },
+     {
+      "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
+      "source": "Space"
+     },
+     {
+      "title": "A Chinese spacecraft just took a bite out of one of Earth’s ‘quasi-moons’",
+      "source": "Scientific American"
+     }
+    ],
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG03THVxak9obHhjTmE5WXlhakhZS1NrQ2dwMEJpS1FoNmZyMURqeEk1Y01ObDlZa2hxVmtFQTNGa2JtNnUzMTRRNWlnVVBPU2dsQVpwUlFpR1NjUThYekxlY1JCQ2VNeUEzRnR2YUcxSHgxN05hYU5uaUZ3bG1yUg?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "This astronaut just ran the Memphis marathon from space",
+    "summary": "",
+    "related": [
+     {
+      "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+      "source": "Smithsonian Magazine"
+     },
+     {
+      "title": "Astronaut Anil Menon completed the St. Jude Memphis Marathon from space.",
+      "source": "The Verge"
+     },
+     {
+      "title": "ADDITION NASA Space Station Marathon Runner",
+      "source": "Herald and News"
+     }
+    ],
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzRtV0l4WXBBbG9jaHJ3Q1pkSlFYS180RGhKRTUzMXNfY0VCSGY5OGF4dVdVRU1NeVhWLUd5Zm9XU19EdHdrakhxRnd4TjN4ZGZRSUtpMGJiQndQM3JxVVBLWmpicndIbXVCbkE0eG1OWTNLZWlYLW1QTzJaTFgzTmcxOU8wRFRROVBGdS1rNk42ZkN5VkdSd2YyMGpRcnFn?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "The Geminids peak on the night of December 13. This year, a thin crescent Moon sets right after the Sun",
+    "summary": "",
+    "related": [
+     {
+      "title": "Geminids could bring 150 meteors an hour to December skies",
+      "source": "KATU"
+     },
+     {
+      "title": "Viewing the 2026 Geminid Meteor Shower",
+      "source": "American Meteor Society"
+     },
+     {
+      "title": "150 meteors an hour at its peak: When to watch the Geminids meteor shower in NC",
+      "source": "Raleigh News & Observer"
+     }
+    ],
+    "category": "science",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "Futura, le média qui explore le monde",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDlKZ2ZZNjNOcWNDc2J1ckVfUTAzQUh2Zy1nb1NTT0VXdXpxMkVhc0ZBcE5Qc3BSbk9JTUkwS0N2ZjNuNTZlbjVEN1dTc1Q0VGlkcTNlSHZhVWJNUWlSM3hmZk9UaXZPUnV0czdnM0RmNXlxb2NKeVkweURnbnBrN3hZZTdJdTkxRmxtem5DN1FLMjQxTktsRUdvQlFVeHIxTlluNE5GQ0pmbDhEMXRwMTdYX3lPdUZNTW41UDlPZE1IRk50Z0NHOW1kUk42cTZMaXFHNFRHSjNMbHJzdVNMbw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ],
+  "chinese": [
+   {
+    "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+    "summary": "",
+    "related": [
+     {
+      "title": "新浪网·",
+      "source": "新浪网"
+     },
+     {
+      "title": "沙特主导的多国联军称拦截飞向利雅得的无人机",
+      "source": "浙江在线"
+     },
+     {
+      "title": "非必要不外出，尽量不乘飞机旅行，我使馆发布重要提醒",
+      "source": "凤凰网"
+     }
+    ],
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNDgxVUJsaEw5VXZCNWU3MFNSQW9ydXdXTnhxR053NzJSSGhKSXZHS0ZzTjdhYkFIVm1TQVN1RW1hOHN6ZHZ2ajk5S2FqZW0xTXhXdl9RMDMxYk1UdFR2ZXZNQ1ZzaVRh?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+    "summary": "",
+    "related": [
+     {
+      "title": "霍尔木兹海峡大消息，国际油价突变",
+      "source": "凤凰网财经"
+     },
+     {
+      "title": "伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸",
+      "source": "新浪网"
+     },
+     {
+      "title": "期货早报：伊朗称三艘油轮霍尔木兹海峡触雷起火 央行连续25个月增持黄金",
+      "source": "同花顺财经"
+     }
+    ],
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcDdDTWpzVnc5STJ6aG1sNlhOdjBNTjJwRGVELU1QMlZ0NUtWblpNYnUtbzJWSThRYnRJLWJxbUFzc21xbGlWV05PVkFKYzBMLUdkOHpsbFRxTHRGaXFLeUZiUHEzX0lGREJXMkJ1dlNIa1pWMEV1dk1FYzhhY2xBSmF6YmE4WUNuQXdGQnc3bV8ySjdrZG1hdjBR?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "视频丨特朗普：永远不忘珍珠港事件",
+    "summary": "",
+    "related": [
+     {
+      "title": "国际随笔丨回望珍珠港，警惕日本“新的战前状态”--国际",
+      "source": "人民网"
+     },
+     {
+      "title": "特朗普：永远不忘珍珠港事件",
+      "source": "新浪网"
+     },
+     {
+      "title": "美国纪念使美国卷入第二次世界大战的珍珠港事件85周年",
+      "source": "美国之音"
+     }
+    ],
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYk5pemVVbjJUM2Vtbzc4LXAwcWVFdGt6SDVIWGhqaWZNdHNjWTRfajN1Sk5ZVy04R3ktSHFjU1dVSm9FWElCX01sNXNQaGRQZ2lNd3JhWDRNUEdCRFdsWg?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "03:10:51【在岸人民币兑美元较周一夜盘收盘跌64点】",
+    "summary": "",
+    "related": [
+     {
+      "title": "12月8日人民币对美元中间价报6.7062 上调11个基点",
+      "source": "中国青年网"
+     },
+     {
+      "title": "人民币中间价报6.7073，三大人民币汇率报价全线贬值！",
+      "source": "中华网财经"
+     },
+     {
+      "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6726元，较周一夜盘收盘跌64点。成交量677.03亿美元。",
+      "source": "Sohu"
+     }
+    ],
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zNmFyTU1wbFpCbjEwQ0Vta1ZlMmMxNlJzdlJ1S0xaR05jdnIzM0lnMWotVjJUN1dtUVl2VWtHNFFQVjAtaUFFSg?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "趙少康揭新竹藍白合破局內幕！黨中央下令徐欣瑩3人全封口",
+    "summary": "",
+    "related": [
+     {
+      "title": "徐欣瑩一封信揭竹縣藍白合破局內幕！黨中央下令「3人不准回應」 她憂2028年恐再上演| 張庭維 | 新聞",
+      "source": "風傳媒"
+     },
+     {
+      "title": "「竹北事件」掀選後藍營檢討聲浪 黃士修點名要鄭麗文交出「這戰犯」",
+      "source": "Newtalk新聞"
+     },
+     {
+      "title": "晚安快評》國民黨虛偽的太陽們（方述斌）",
+      "source": "Yahoo新聞"
+     }
+    ],
+    "category": "chinese",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsQ01PUTBlUUh0NEhSUHRaRUdGeURiY1JwSTE4RzFWS3hBbDJneGh0QkUzdGMwUEdmd01ad1dlTnNGNXpUeW9WX0FuTTdOdXRaOTRvZzBWWHZvRDR4SWVlU1RnMXNBRVE2d0HSAW9BVV95cUxQQUZ4ajdCRUx6ekZPRm0wMUw1bV9fTm02ZkZJaVZlM1FPRkRuUEdUYWVIdlZfMVlTd3BkdDhlam54OWVfY1NyU1l1blBYaEZSY2NSN0tBMDl6dWFPSHJDMktQdXI4NU53RndVQzBNY0E?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ],
+  "culture": [
+   {
+    "title": "UFC’s White says he apologized to Barack Obama after fighter insulted Michelle Obama",
+    "summary": "",
+    "related": [
+     {
+      "title": "UFC's White says he apologized to the Obamas for Hokit insult",
+      "source": "ESPN"
+     },
+     {
+      "title": "UFC's Dana White Reveals He Personally Apologized to Barack Obama Over Josh Hokit",
+      "source": "Sports Illustrated"
+     },
+     {
+      "title": "Dana White called Obama to apologize for UFC White House fight insult",
+      "source": "The Hill"
+     }
+    ],
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0NrYm0taGNZb1JvcTZKVzJ3LXJYVENvWlBJMDhYQVQ1MU41QUZvTEQwX3didDNzc1V4ZkV2eV9RR2ZaTE5QZHdMcFVSVTBBMUsyQkVEOXA5S29xZnhOaS01czZOTFFfLV9GTDRTTVp2MTZ1WDRlb0U1MG8yd3poZ29iNnV3YU1fRExtZTF2dmF2NzA3dWQzN2hiWGFITUN3alNaVzh2S0M1LXktSEtuTmhValYxOGZ5eWR6VEpSMTRCcUU?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Ex-UNC football staffer alleges racial discrimination, wrongful termination by Lombardi, school",
+    "summary": "",
+    "related": [
+     {
+      "title": "Ex-North Carolina staffer files lawsuit, claiming racial discrimination",
+      "source": "ESPN"
+     },
+     {
+      "title": "Ex-director accuses UNC-Chapel Hill of racial discrimination in football program",
+      "source": "Courthouse News Service"
+     },
+     {
+      "title": "Fired UNC staffer accuses former GM Michael Lombardi of racial discrimination, Lombardi calls accusations 'completely false'",
+      "source": "Yahoo Sports"
+     }
+    ],
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "WRAL",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSWhPdHUyMHB0N0dtNG1IR2ltNkgwcDVlUDlMYmhQdjRXZEVvS1ltMGNxbzRrUFRoVFlyaXZYSnRKRzdidTRaejVSVDEzaTNtSG01anBTNFgzaExiWV91QUVQVEhIa0c5SjloUTdCTkdYenl2ZlpHbEg2WHNPREoyQnEzSlJfdE51T0p0NE16MURFT2FBQ3FTTjk4NEZQU2Y1UUJFUEs5ZHJXd2RJMDVpNTNvUUhxNXYtOFIzZC1EMno?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM: Sources - The Athletic",
+    "summary": "",
+    "related": [
+     {
+      "title": "Fever hiring Magic executive Becky Bonner as GM",
+      "source": "ESPN"
+     },
+     {
+      "title": "Pacers Sports & Entertainment names Becky Bonner general manager of Indiana Fever",
+      "source": "Indiana Fever"
+     },
+     {
+      "title": "Caitlin Clark's Fever Hire Magic Exec Becky Bonner, Kevin Durant Praises Move Ahead of WNBA FA",
+      "source": "Bleacher Report"
+     }
+    ],
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmxJeDl6cFJ5WXMtV1FsR0phcWwzcDQyMzkzVXk5OTNJVGJ0emxRVFpaYldRRmh3dXA0NWRib3hCX0V1Rk1SUHF2aDFSWkpWTVkzbHFnSmgzRFYtZ09HRWFFQUxpa2dpaHJLVGp3SXpiWlIzeUV5c2ZoZm1ZQUsxd3BZS3RXZ1E3akszMjJtazVjNGlhbW1yaVFWZw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Porn Star Dani Daniels' Husband Fatally Shot Himself, Left 3 Suicide Notes, Cops Say",
+    "summary": "",
+    "related": [
+     {
+      "title": "Popular Sarasota coffee shop closes after owner's tragic death",
+      "source": "Sarasota Herald-Tribune"
+     },
+     {
+      "title": "Porn star confirms husband’s cause of death",
+      "source": "News.com.au"
+     },
+     {
+      "title": "Porn star Dani Daniels reveals husband killed himself after wedding anniversary",
+      "source": "New York Post"
+     }
+    ],
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "TMZ",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04N1ktYkNhM3haSVhZLU9rS1VnajNKOWV3QXY2T2tSNy1LRFZrT014X1BvRl9zRGhlOXdwaEJMaEJLSFdKbEkyNlpHaHZraFR3WkowRWFwMFU1UEZqOU5EUDhVc3VKank2M3hIMEhJLXpSY3dtRmMxVXV4bw?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   },
+   {
+    "title": "Cindy Crawford gives emotional statement months after son's death: \"I can't imagine feeling joy again right now\"",
+    "summary": "",
+    "related": [
+     {
+      "title": "‘Don’t ask me how I’m doing’: Mourning Cindy Crawford posts vulnerable statement",
+      "source": "Los Angeles Times"
+     },
+     {
+      "title": "'Shattered' Cindy Crawford opens up about grieving her son, Presley Gerber",
+      "source": "CBC"
+     },
+     {
+      "title": "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: \"I Am Searching For Hope. I Can’t Imagine Ever Feeling Joy Again\"",
+      "source": "Deadline"
+     }
+    ],
+    "category": "culture",
+    "importance": 0,
+    "is_update": false,
+    "sources": [
+     {
+      "name": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNkhXM3JXOVlwdDlNbTMwQ1lNanJmbk5QczFLZ00yYnUzVEJzVm9mdW10R29pM3VWTTgwUHNCc1hlZ3FaUkxrS0V4b1A0MnZtNmVTS1FBU1lqUldZek14VmxYMDhHU3dnOEJVU3hSRTI4cFpOMVdxdmFCd2lQZmVCTzhXVkp0NDA2cnB2YmI0Z21UOE10?oc=5",
+      "platform": "news"
+     }
+    ],
+    "source_count": 5
+   }
+  ]
+ },
+ "videos": [
+  {
+   "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+   "channel": "Fireship",
+   "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+   "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
+   "summary": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013 Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in. Want more Fireship? 🗞️ Newsletter: https://bytes.dev 🧠 Courses: https://fireship.dev",
+   "why": "",
+   "views": 855072
+  },
+  {
+   "title": "The best images from Nasa’s new space telescope | BBC News",
+   "channel": "BBC News",
+   "link": "https://www.youtube.com/watch?v=KdnPVFh2QV0",
+   "thumbnail": "https://i.ytimg.com/vi/KdnPVFh2QV0/hqdefault.jpg",
+   "summary": "The first photos from Nasa's powerful next-generation telescope have been revealed. The Nancy Grace Roman Telescope has been able to capture \"more of the universe than anything we've ever put into space before\", said Nasa Administrator Jared Isaacman. The telescope has reached its first vantage poin",
+   "why": "",
+   "views": 213458
+  },
+  {
+   "title": "朝鮮統治家族不為人知的秘密－ BBC News 中文",
+   "channel": "BBC News 中文",
+   "link": "https://www.youtube.com/watch?v=gyPAY8GUI0w",
+   "thumbnail": "https://i.ytimg.com/vi/gyPAY8GUI0w/hqdefault.jpg",
+   "summary": "誰將成為朝鮮的下一任領導人？韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。 這條影片將深入探討這個家族的內幕，並分析金氏的權力繼承安排是否已成定局。 00:00 金正恩的女兒金主愛是誰？ 00:57 金氏家族如何在朝鮮掌握政權？ 02:19 金正日不為人知的家庭與接班人 02:52 金正男與日本迪士尼樂園風波 03:11 金正恩如何成為朝鮮領導人？ 04:00 金正恩的叔叔張成澤遭處決 04:38 金正男遭神經毒劑暗殺 05:16 金正恩的妹妹金與正 06:28",
+   "why": "",
+   "views": 79541
+  }
+ ],
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T22:19:48.388120+00:00",
+ "stats": {
+  "items": 426,
+  "sources_ok": 32,
+  "sources_total": 36,
+  "failed": [
+   "The Guardian",
+   "Reddit r/worldnews",
+   "Reddit r/technology",
+   "Reddit r/science"
+  ]
+ }
+}
